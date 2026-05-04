@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  /* Modern font stack for better readability */
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  /* Soft, cool-toned background to make content pop */
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  color: #2d3436;
+}
+
+h1, h2, h3 {
+  margin: 0;
+  /* Gradient text effect for a splash of color */
+  background: linear-gradient(to right, #6c5ce7, #00cec9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  /* Card effect */
+  background: #ffffff;
+  border-radius: 12px;
+  /* Soft "Glassmorphism" shadow */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  border-top: 5px solid #6c5ce7; /* Colorful accent bar */
+}
+
+/* Bonus: Adding style to links or buttons inside the container */
+a {
+  color: #0984e3;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #6c5ce7;
+}s
+

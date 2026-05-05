@@ -36,7 +36,7 @@ export default function App() {
     }}>
       
       {/* HEADER */}
-      <h1 style={{ color: "#4a4aff" }}>Stephen's Blog 🚀</h1>
+      <h1 style={{ color: "#4a4aff" }}>Stephen's Blog </h1>
 
       {/* FORM */}
       <form onSubmit={handleSubmit} style={{
